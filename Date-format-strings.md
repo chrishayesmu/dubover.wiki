@@ -15,4 +15,11 @@ The "Chat timestamp format" option gives you precise control over how timestamps
 
 ## Breakdown of format options ##
 
-The date format strings are based on [C# format strings](https://msdn.microsoft.com/en-us/library/8kb3ddd4%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396).
+The date format strings are based on [C# format strings](https://msdn.microsoft.com/en-us/library/8kb3ddd4%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396). A limited subset of the format specifiers in C# are implemented within dubover:
+
+* `d`
+* `dd`
+* `ddd`
+* `h`
+* `hh`
+* `H`
