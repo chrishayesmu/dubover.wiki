@@ -14,3 +14,5 @@ The "Chat timestamp format" option gives you precise control over how timestamps
 | 24-hour time with numeric date. | 12/31/15 21:45      | M/d/y H:m        |
 
 ## Breakdown of format options ##
+
+The date format strings are based on [C# format strings](https://msdn.microsoft.com/en-us/library/8kb3ddd4%28v=vs.110%29.aspx?f=255&MSPPError=-2147217396).
