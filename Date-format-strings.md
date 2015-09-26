@@ -6,12 +6,12 @@ The "Chat timestamp format" option gives you precise control over how timestamps
 
 | Description                     | Sample output       | Format string    |
 | ------------------------------- | ------------------- | ---------------- |
-| Basic 12-hour time.             | 9:45 PM             | h:m tt           |
-| Basic 24-hour time.             | 21:45               | H:m              |
-| 12-hour time with date.         | Fri Dec 31, 9:45 PM | ddd MMM d h:m tt |
-| 24-hour time with date.         | Fri Dec 31, 21:45   | ddd MMM d H:m    |
-| 12-hour time with numeric date. | 12/31/15 9:45 PM    | M/d/yy h:m tt    |
-| 24-hour time with numeric date. | 12/31/15 21:45      | M/d/y H:m        |
+| Basic 12-hour time.             | 9:45 PM             | h:mm tt           |
+| Basic 24-hour time.             | 21:45               | H:m  m            |
+| 12-hour time with date.         | Fri Dec 31, 9:45 PM | ddd MMM d h:mm tt |
+| 24-hour time with date.         | Fri Dec 31, 21:45   | ddd MMM d H:mm    |
+| 12-hour time with numeric date. | 12/31/15 9:45 PM    | M/d/yy h:mm tt    |
+| 24-hour time with numeric date. | 12/31/15 21:45      | M/d/y H:mm        |
 
 ## Breakdown of format options ##
 
