@@ -2,10 +2,13 @@
 
 The "Chat timestamp format" option gives you precise control over how timestamps are displayed in the chat window. Most people can use the originally-set value or one of the premade formats below. Advanced users can see a breakdown of exactly how the dates are formatted at the bottom of the page.
 
+If you want to keep the regular dubtrack timestamps, which are relative timestamps such as "about 2 hours ago", erase the contents of the "Chat timestamp format" field and apply.
+
 ## Premade formats ##
 
-| Description                     | Sample output       | Format string    |
-| ------------------------------- | ------------------- | ---------------- |
+| Description                     | Sample output       | Format string     |
+| ------------------------------- | ------------------- | ----------------- |
+| Default dubtrack timestamps.    | about a minute ago  | (leave blank)     |
 | Basic 12-hour time.             | 9:45 PM             | h:mm tt           |
 | Basic 24-hour time.             | 21:45               | H:m  m            |
 | 12-hour time with date.         | Fri Dec 31, 9:45 PM | ddd MMM d h:mm tt |
